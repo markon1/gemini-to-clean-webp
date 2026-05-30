@@ -1,0 +1,25 @@
+{
+  "name": "gemini-to-clean-webp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/markon1/gemini-to-clean-webp.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/markon1/gemini-to-clean-webp/issues"
+  },
+  "homepage": "https://github.com/markon1/gemini-to-clean-webp#readme",
+  "dependencies": {
+    "@pilio/gemini-watermark-remover": "github:GargantuaX/gemini-watermark-remover",
+    "sharp": "^0.34.5"
+  }
+}
